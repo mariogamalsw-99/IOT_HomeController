@@ -1,6 +1,6 @@
 #include <QGuiApplication>
 #include <QQmlApplicationEngine>
-
+#include "Controller/light_controll.h"
 int main(int argc, char *argv[])
 {
     QGuiApplication app(argc, argv);

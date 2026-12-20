@@ -21,6 +21,7 @@ qt_add_qml_module(appIOT_controller
     URI IOT_controller
     QML_FILES
     Main.qml
+    Qml_items/LightCard.qml
     SOURCES Controller/light_controll.h Controller/light_controll.cpp
 )
 
