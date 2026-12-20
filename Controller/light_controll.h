@@ -13,8 +13,9 @@ class Light_Controll : public QObject
 public:
     explicit Light_Controll(QObject *parent = nullptr);
     bool lightState() const;
-    void setLightState(bool);
     float britness() const;
+public slots:
+    void setLightState(bool);
     void setBritness(float);
 
 signals:

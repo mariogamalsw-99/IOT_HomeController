@@ -5,6 +5,7 @@ Item {
     id: rootItem
     required property real lightBritness
     required property bool lightState
+    property string name
     Rectangle{
         z:-1
         color:"black"
@@ -43,9 +44,11 @@ Item {
                 Layout.fillWidth:true
                 Layout.topMargin: 10
                 Layout.alignment: Qt.AlignCenter
-                text: qsTr("Britness")
+                text:rootItem.name+" "+ qsTr("Britness")
                 font.bold: true
-                font.pixelSize: width * 0.2
+                fontSizeMode:Text.HorizontalFit
+                horizontalAlignment: Text.AlignHCenter
+                verticalAlignment: Text.AlignVCenter
                 color: "white"
             }
             RowLayout {
@@ -71,7 +74,7 @@ Item {
              Switch{
                  // Layout.preferredHeight:rootItem.height/90
                  checked:rootItem.lightState
-                 onClicked:rootItem.lightState=checked
+                 onToggled:rootItem.lightState=checked
              }
 
             }
@@ -81,10 +84,9 @@ Item {
                 from:0
                 to:100
                 value:rootItem.lightBritness
-                onValueChanged:function()
+                onMoved:function()
                 {
                                    rootItem.lightBritness=value
-                                    console .log(rootItem.lightBritness)
                 }
             }
         }

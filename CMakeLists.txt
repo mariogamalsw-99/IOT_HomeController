@@ -22,7 +22,9 @@ qt_add_qml_module(appIOT_controller
     QML_FILES
     Main.qml
     Qml_items/LightCard.qml
+    Qml_items/TempCard.qml
     SOURCES Controller/light_controll.h Controller/light_controll.cpp
+    Controller/temp_controller.h Controller/temp_controller.cpp
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
